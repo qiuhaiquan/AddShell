@@ -1,0 +1,1036 @@
+2026-02-06 21:10:44,672 - AddShell-Prod - INFO - 初始化检查通过: /home/qhq/add_shell/hello
+2026-02-06 21:10:44,688 - AddShell-Prod - INFO - 文件解析完成: 类型=ELF, 架构=(3, 8), 代码段大小=259字节
+2026-02-06 21:10:44,688 - AddShell-Prod - INFO - 开始生产级加壳流程
+2026-02-06 21:10:44,689 - AddShell-Prod - INFO - 反汇编完成: 指令数=67, 基本块数=19
+2026-02-06 21:10:56,991 - AddShell-Prod - INFO - RSA密钥生成成功: 密钥长度=4096位, 公钥MD5=65bce535b571f70c6a4eed44cc78209c
+2026-02-06 21:10:57,001 - AddShell-Prod - INFO - 代码加密完成: 分块数=20, 分块大小=13字节
+2026-02-06 21:10:57,001 - AddShell-Prod - INFO - 壳代码生成成功: 长度=105字节
+2026-02-06 21:10:57,001 - AddShell-Prod - INFO - 加壳流程执行完成
+2026-02-06 21:10:57,001 - AddShell-Prod - INFO - 壳代码注入成功: 注入位置=0x1153
+2026-02-06 21:10:57,001 - AddShell-Prod - INFO - 资源释放完成
+2026-02-06 21:13:45,770 - 169846 - AddShell-Prod - WARNING - 检测到调试器（TracerPid）
+2026-02-06 21:13:45,770 - 169846 - AddShell-Prod - ERROR - 加壳失败: 检测到调试器，加壳终止
+2026-02-06 21:15:33,979 - 170835 - AddShell-Prod - INFO - 前置检查通过: /home/qhq/add_shell/hello
+2026-02-06 21:15:33,995 - 170835 - AddShell-Prod - INFO - 文件解析完成: ELF, (3, 8), 代码段259字节
+2026-02-06 21:16:08,406 - 170835 - AddShell-Prod - INFO - 混合密钥生成成功: AES-256位, RSA-4096位
+2026-02-06 21:16:08,422 - 170835 - AddShell-Prod - INFO - 代码加密完成: 5分块, 公钥MD5=40e7f7351d3d3883b6fad53504042da7
+2026-02-06 21:16:08,423 - 170835 - AddShell-Prod - ERROR - 加壳失败: 'ascii' codec can't encode characters in position 324-329: ordinal not in range(128)
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 623, in run
+    self._generate_shell_code()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 569, in _generate_shell_code
+    antidebug_code = self.assembler.generate_antidebug_code()
+  File "/home/qhq/add_shell/addshell.py", line 277, in generate_antidebug_code
+    encoding, _ = self.ks.asm(asm)
+                  ~~~~~~~~~~~^^^^^
+  File "/home/qhq/add_shell/.venv/lib/python3.13/site-packages/keystone/keystone.py", line 208, in asm
+    string = string.encode('ascii')
+UnicodeEncodeError: 'ascii' codec can't encode characters in position 324-329: ordinal not in range(128)
+
+2026-02-06 21:16:08,423 - 170835 - AddShell-Prod - ERROR - 加壳失败: 'ascii' codec can't encode characters in position 324-329: ordinal not in range(128)
+2026-02-06 21:18:15,634 - 172250 - AddShell-Prod - INFO - 前置检查通过: /home/qhq/add_shell/hello
+2026-02-06 21:18:15,650 - 172250 - AddShell-Prod - INFO - 文件解析完成: ELF, (3, 8), 代码段259字节
+2026-02-06 21:18:32,083 - 172250 - AddShell-Prod - INFO - 混合密钥生成成功: AES-256位, RSA-4096位
+2026-02-06 21:18:32,093 - 172250 - AddShell-Prod - INFO - 代码加密完成: 5分块, 公钥MD5=75c2cfaab2bc58414ac705ebe2bfccce
+2026-02-06 21:18:32,094 - 172250 - AddShell-Prod - ERROR - 加壳失败: Invalid operand (KS_ERR_ASM_INVALIDOPERAND)
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 616, in run
+    self._generate_shell_code()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 562, in _generate_shell_code
+    antidebug_code = self.assembler.generate_antidebug_code()
+  File "/home/qhq/add_shell/addshell.py", line 275, in generate_antidebug_code
+    encoding, _ = self.ks.asm(asm)
+                  ~~~~~~~~~~~^^^^^
+  File "/home/qhq/add_shell/.venv/lib/python3.13/site-packages/keystone/keystone.py", line 213, in asm
+    raise KsError(errno, stat_count.value)
+keystone.keystone.KsError: Invalid operand (KS_ERR_ASM_INVALIDOPERAND)
+
+2026-02-06 21:18:32,094 - 172250 - AddShell-Prod - ERROR - 加壳失败: Invalid operand (KS_ERR_ASM_INVALIDOPERAND)
+2026-02-06 21:19:25,569 - 172886 - AddShell-Prod - INFO - 前置检查通过: /home/qhq/add_shell/hello
+2026-02-06 21:19:25,585 - 172886 - AddShell-Prod - INFO - 文件解析完成: ELF, (3, 8), 代码段259字节
+2026-02-06 21:20:17,272 - 172886 - AddShell-Prod - INFO - 混合密钥生成成功: AES-256位, RSA-4096位
+2026-02-06 21:20:17,283 - 172886 - AddShell-Prod - INFO - 代码加密完成: 5分块, 公钥MD5=a6c40681608374fb0dd6445bb49738aa
+2026-02-06 21:20:17,284 - 172886 - AddShell-Prod - ERROR - 加壳失败: 'ascii' codec can't encode characters in position 73-74: ordinal not in range(128)
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 615, in run
+    self._generate_shell_code()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 563, in _generate_shell_code
+    verify_code = self.assembler.generate_verify_code(self.pub_key_md5)
+  File "/home/qhq/add_shell/addshell.py", line 234, in generate_verify_code
+    encoding, _ = self.ks.asm(asm)
+                  ~~~~~~~~~~~^^^^^
+  File "/home/qhq/add_shell/.venv/lib/python3.13/site-packages/keystone/keystone.py", line 208, in asm
+    string = string.encode('ascii')
+UnicodeEncodeError: 'ascii' codec can't encode characters in position 73-74: ordinal not in range(128)
+
+2026-02-06 21:20:17,284 - 172886 - AddShell-Prod - ERROR - 加壳失败: 'ascii' codec can't encode characters in position 73-74: ordinal not in range(128)
+2026-02-06 21:20:50,258 - 174089 - AddShell-Prod - INFO - 前置检查通过: /home/qhq/add_shell/hello
+2026-02-06 21:20:50,274 - 174089 - AddShell-Prod - INFO - 文件解析完成: ELF, (3, 8), 代码段259字节
+2026-02-06 21:22:00,627 - 174089 - AddShell-Prod - INFO - 混合密钥生成成功: AES-256位, RSA-4096位
+2026-02-06 21:22:00,636 - 174089 - AddShell-Prod - INFO - 代码加密完成: 5分块, 公钥MD5=f453730d641e174f04478a144aac0d81
+2026-02-06 21:22:00,638 - 174089 - AddShell-Prod - ERROR - 加壳失败: Cannot find a symbol (KS_ERR_ASM_SYMBOL_MISSING)
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 611, in run
+    self._generate_shell_code()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 561, in _generate_shell_code
+    decrypt_code = self.assembler.generate_decrypt_code()
+  File "/home/qhq/add_shell/addshell.py", line 288, in generate_decrypt_code
+    encoding, _ = self.ks.asm(asm)
+                  ~~~~~~~~~~~^^^^^
+  File "/home/qhq/add_shell/.venv/lib/python3.13/site-packages/keystone/keystone.py", line 213, in asm
+    raise KsError(errno, stat_count.value)
+keystone.keystone.KsError: Cannot find a symbol (KS_ERR_ASM_SYMBOL_MISSING)
+
+2026-02-06 21:22:00,638 - 174089 - AddShell-Prod - ERROR - 加壳失败: Cannot find a symbol (KS_ERR_ASM_SYMBOL_MISSING)
+2026-02-06 21:23:33,700 - 175571 - AddShell-Prod - INFO - 前置检查通过: /home/qhq/add_shell/hello
+2026-02-06 21:23:33,721 - 175571 - AddShell-Prod - INFO - 文件解析完成: ELF, (3, 8), 代码段259字节
+2026-02-06 21:24:05,203 - 175571 - AddShell-Prod - INFO - 混合密钥生成成功: AES-256位, RSA-4096位
+2026-02-06 21:24:05,265 - 175571 - AddShell-Prod - INFO - 代码加密完成: 5分块, 公钥MD5=2a17b3fab1fd17ef3806a754440bf06b
+2026-02-06 21:24:29,791 - 175571 - AddShell-Prod - ERROR - 加壳失败: Cannot find a symbol (KS_ERR_ASM_SYMBOL_MISSING)
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 611, in run
+    self._generate_shell_code()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 561, in _generate_shell_code
+    decrypt_code = self.assembler.generate_decrypt_code()
+  File "/home/qhq/add_shell/addshell.py", line 288, in generate_decrypt_code
+    encoding, _ = self.ks.asm(asm)
+                  ~~~~~~~~~~~^^^^^
+  File "/home/qhq/add_shell/.venv/lib/python3.13/site-packages/keystone/keystone.py", line 213, in asm
+    raise KsError(errno, stat_count.value)
+keystone.keystone.KsError: Cannot find a symbol (KS_ERR_ASM_SYMBOL_MISSING)
+
+2026-02-06 21:24:29,791 - 175571 - AddShell-Prod - ERROR - 加壳失败: Cannot find a symbol (KS_ERR_ASM_SYMBOL_MISSING)
+2026-02-06 21:26:31,148 - 177119 - AddShell-Prod - INFO - 前置检查通过: /home/qhq/add_shell/hello
+2026-02-06 21:26:31,168 - 177119 - AddShell-Prod - INFO - 文件解析完成: ELF, (3, 8), 代码段259字节
+2026-02-06 21:26:39,866 - 177119 - AddShell-Prod - INFO - 混合密钥生成成功: AES-256位, RSA-4096位
+2026-02-06 21:26:39,884 - 177119 - AddShell-Prod - INFO - 代码加密完成: 5分块, 公钥MD5=94ed824197816c37c593c81ec85fcb5c
+2026-02-06 21:31:25,969 - 179832 - MainThread - AddShell-Prod - WARNING - 调试器检测: TracerPid=179806
+2026-02-06 21:31:25,969 - 179832 - MainThread - AddShell-Prod - ERROR - 加壳失败: 检测到调试器，加壳终止（生产级保护）
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 1482, in main
+    shell = AddShell(target_file)
+  File "/home/qhq/add_shell/addshell.py", line 1117, in __init__
+    self._production_pre_check()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 1139, in _production_pre_check
+    raise RuntimeError("检测到调试器，加壳终止（生产级保护）")
+RuntimeError: 检测到调试器，加壳终止（生产级保护）
+
+2026-02-06 21:31:49,025 - 180083 - MainThread - AddShell-Prod - WARNING - 病毒扫描工具不存在: /usr/bin/clamscan
+2026-02-06 21:31:49,026 - 180083 - MainThread - AddShell-Prod - ERROR - 加壳失败: 输入文件病毒扫描失败: 扫描工具不存在
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 1482, in main
+    shell = AddShell(target_file)
+  File "/home/qhq/add_shell/addshell.py", line 1117, in __init__
+    self._production_pre_check()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 1145, in _production_pre_check
+    raise RuntimeError(f"输入文件病毒扫描失败: {scan_msg}")
+RuntimeError: 输入文件病毒扫描失败: 扫描工具不存在
+
+2026-02-06 21:34:03,287 - 181615 - MainThread - AddShell-Prod - INFO - 生产级前置检查通过: /home/qhq/add_shell/hello
+2026-02-06 21:34:03,303 - 181615 - MainThread - AddShell-Prod - ERROR - 加壳失败: No module named 'elftools.elf.header'
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 1482, in main
+    shell = AddShell(target_file)
+  File "/home/qhq/add_shell/addshell.py", line 1119, in __init__
+    self._parse_file_production()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 1199, in _parse_file_production
+    self._parse_elf_production(f, header)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/qhq/add_shell/addshell.py", line 1221, in _parse_elf_production
+    from elftools.elf.header import ELFHeader
+ModuleNotFoundError: No module named 'elftools.elf.header'
+
+2026-02-06 21:35:15,364 - 182248 - MainThread - AddShell-Prod - INFO - 生产级前置检查通过: /home/qhq/add_shell/hello
+2026-02-06 21:35:15,384 - 182248 - MainThread - AddShell-Prod - ERROR - 加壳失败: 'Section' object has no attribute 'get'
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 1370, in main
+    shell = AddShell(target_file)
+  File "/home/qhq/add_shell/addshell.py", line 1036, in __init__
+    self._parse_file_production()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 1103, in _parse_file_production
+    self._parse_elf_production(f, header)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/qhq/add_shell/addshell.py", line 1158, in _parse_elf_production
+    'offset': text_section.get('sh_offset', 0),
+              ^^^^^^^^^^^^^^^^
+AttributeError: 'Section' object has no attribute 'get'
+
+2026-02-06 21:37:20,362 - 183367 - MainThread - AddShell-Prod - INFO - 生产级前置检查通过: /home/qhq/add_shell/hello
+2026-02-06 21:37:20,381 - 183367 - MainThread - AddShell-Prod - ERROR - 加壳失败: 'NoneType' object has no attribute 'arch_name'
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 1371, in main
+    shell = AddShell(target_file)
+  File "/home/qhq/add_shell/addshell.py", line 1036, in __init__
+    self._parse_file_production()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 1117, in _parse_file_production
+    f"文件解析完成: {self.file_type}, 架构={self.assembler.arch_name}, "
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'arch_name'
+
+2026-02-07 17:53:17,344 - 4840 - MainThread - AddShell-Prod - INFO - 生产级前置检查通过: /home/qhq/add_shell/hello
+2026-02-07 17:53:17,385 - 4840 - MainThread - AddShell-Prod - ERROR - 加壳失败: 'NoneType' object has no attribute 'arch_name'
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 1371, in main
+    shell = AddShell(target_file)
+  File "/home/qhq/add_shell/addshell.py", line 1036, in __init__
+    self._parse_file_production()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 1117, in _parse_file_production
+    f"文件解析完成: {self.file_type}, 架构={self.assembler.arch_name}, "
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'arch_name'
+
+2026-02-07 18:01:12,123 - 9084 - MainThread - AddShell-Prod - INFO - 生产级前置检查通过: /home/qhq/add_shell/hello
+2026-02-07 18:03:44,885 - 10429 - MainThread - AddShell-Prod - INFO - 生产级前置检查通过: /home/qhq/add_shell/hello
+2026-02-07 18:03:44,887 - 10429 - MainThread - AddShell-Prod - ERROR - 加壳失败: cannot unpack non-iterable NoneType object
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 1371, in main
+    shell = AddShell(target_file)
+  File "/home/qhq/add_shell/addshell.py", line 1036, in __init__
+    self.assembler = ProductionAssembler(self.arch_info)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/qhq/add_shell/addshell.py", line 256, in __init__
+    self.cs_arch, self.cs_mode, self.ks_arch, self.ks_mode = arch_info
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: cannot unpack non-iterable NoneType object
+
+2026-02-07 18:06:38,580 - 11956 - MainThread - AddShell-Prod - INFO - 生产级前置检查通过: /home/qhq/add_shell/hello
+2026-02-07 18:06:38,581 - 11956 - MainThread - AddShell-Prod - ERROR - 加壳失败: cannot unpack non-iterable NoneType object
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 1367, in main
+    shell = AddShell(target_file)
+  File "/home/qhq/add_shell/addshell.py", line 1033, in __init__
+    self.assembler = ProductionAssembler(self.arch_info)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/qhq/add_shell/addshell.py", line 253, in __init__
+    self.cs_arch, self.cs_mode, self.ks_arch, self.ks_mode = arch_info
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: cannot unpack non-iterable NoneType object
+
+2026-02-07 18:07:07,098 - 12255 - MainThread - AddShell-Prod - INFO - 生产级前置检查通过: /home/qhq/add_shell/hello
+2026-02-07 18:25:44,065 - 21620 - MainThread - AddShell-Prod - INFO - 生产级前置检查通过: /home/qhq/add_shell/hello
+2026-02-07 18:25:44,081 - 21620 - MainThread - AddShell-Prod - INFO - 文件解析完成: ELF, 代码段=0x1050 (0x259字节)
+2026-02-07 18:25:44,081 - 21620 - MainThread - AddShell-Prod - INFO - 开始生产级加壳: /home/qhq/add_shell/hello
+2026-02-07 18:25:44,397 - 21620 - MainThread - AddShell-Prod - INFO - 密钥生成完成: RSA-2048位, AES-256位, 公钥SHA256=e6662c9f3859fe23...
+2026-02-07 18:25:44,405 - 21620 - MainThread - AddShell-Prod - INFO - 代码加密完成: 3分块, 加密后大小=528字节
+2026-02-07 18:25:44,406 - 21620 - MainThread - AddShell-Prod - ERROR - 反调试代码生成失败: Invalid operand (KS_ERR_ASM_INVALIDOPERAND)
+2026-02-07 18:25:44,407 - 21620 - MainThread - AddShell-Prod - ERROR - 加壳失败: Invalid operand (KS_ERR_ASM_INVALIDOPERAND)
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 1304, in run
+    self._generate_shell_code_production()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 1221, in _generate_shell_code_production
+    key_verify_code = self.assembler.generate_key_verify_code(self.crypto.pub_key_hash)
+  File "/home/qhq/add_shell/addshell.py", line 528, in generate_key_verify_code
+    encoding, count = self.ks.asm(asm_clean)
+                      ~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/qhq/add_shell/.venv/lib/python3.13/site-packages/keystone/keystone.py", line 213, in asm
+    raise KsError(errno, stat_count.value)
+keystone.keystone.KsError: Invalid operand (KS_ERR_ASM_INVALIDOPERAND)
+
+2026-02-07 18:25:44,408 - 21620 - MainThread - AddShell-Prod - ERROR - 加壳失败: Invalid operand (KS_ERR_ASM_INVALIDOPERAND)
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 1368, in main
+    shell.run()
+    ~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 1304, in run
+    self._generate_shell_code_production()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 1221, in _generate_shell_code_production
+    key_verify_code = self.assembler.generate_key_verify_code(self.crypto.pub_key_hash)
+  File "/home/qhq/add_shell/addshell.py", line 528, in generate_key_verify_code
+    encoding, count = self.ks.asm(asm_clean)
+                      ~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/qhq/add_shell/.venv/lib/python3.13/site-packages/keystone/keystone.py", line 213, in asm
+    raise KsError(errno, stat_count.value)
+keystone.keystone.KsError: Invalid operand (KS_ERR_ASM_INVALIDOPERAND)
+
+2026-02-07 20:14:03,215 - 161547 - MainThread - AddShell-Prod - INFO - 前置检查通过: /home/qhq/add_shell/hello
+2026-02-07 20:14:03,231 - 161547 - MainThread - AddShell-Prod - ERROR - 加壳失败: Unknown format code 'x' for object of type 'str'
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 687, in main
+    shell = AddShell(target_file)
+  File "/home/qhq/add_shell/addshell.py", line 436, in __init__
+    self._parse_file()
+    ~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 458, in _parse_file
+    self._parse_elf(f, header)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/qhq/add_shell/addshell.py", line 487, in _parse_elf
+    raise ValueError(f"不支持的ELF架构: 0x{e_machine:x}")
+                                          ^^^^^^^^^^^^^
+ValueError: Unknown format code 'x' for object of type 'str'
+
+2026-02-07 20:18:01,102 - 181880 - MainThread - AddShell-Prod - INFO - 前置检查通过: /home/qhq/add_shell/hello
+2026-02-07 20:18:01,113 - 181880 - MainThread - AddShell-Prod - ERROR - 加壳失败: invalid literal for int() with base 10: 'EM_X86_64'
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 664, in main
+    shell = AddShell(target_file)
+  File "/home/qhq/add_shell/addshell.py", line 409, in __init__
+    self._parse_file()
+    ~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 431, in _parse_file
+    self._parse_elf(f, header)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/qhq/add_shell/addshell.py", line 458, in _parse_elf
+    e_machine = int(elf_header['e_machine'])
+ValueError: invalid literal for int() with base 10: 'EM_X86_64'
+
+2026-02-07 20:40:01,626 - 1261426 - MainThread - AddShell-Prod - INFO - 前置检查通过: /home/qhq/add_shell/hello
+2026-02-07 20:40:01,635 - 1261426 - MainThread - AddShell-Prod - INFO - ELF架构字符串转换: EM_X86_64 -> 0x3e
+2026-02-07 20:40:01,636 - 1261426 - MainThread - AddShell-Prod - INFO - 文件解析完成: ELF, 代码段=0x1050 (0x259字节)
+2026-02-07 20:40:01,641 - 1261426 - MainThread - AddShell-Prod - INFO - 开始加壳: /home/qhq/add_shell/hello
+2026-02-07 20:40:02,753 - 1261426 - MainThread - AddShell-Prod - INFO - 密钥生成完成: RSA-2048位, AES-256位, 公钥SHA256=539a5f2f83b71991...
+2026-02-07 20:40:02,760 - 1261426 - MainThread - AddShell-Prod - INFO - 代码加密完成: 3分块, 加密后大小=432字节
+2026-02-07 20:40:02,761 - 1261426 - MainThread - AddShell-Prod - ERROR - 反调试代码生成失败: Invalid operand (KS_ERR_ASM_INVALIDOPERAND)，使用NOP降级
+2026-02-07 20:40:02,761 - 1261426 - MainThread - AddShell-Prod - ERROR - 解密代码生成失败: Invalid operand (KS_ERR_ASM_INVALIDOPERAND)
+2026-02-07 20:40:02,761 - 1261426 - MainThread - AddShell-Prod - INFO - 壳代码生成完成: 总长度=706字节, 反调试代码长度=16字节
+2026-02-07 20:40:02,761 - 1261426 - MainThread - AddShell-Prod - INFO - 加壳流程完成: /home/qhq/add_shell/hello, 反调试功能已启用
+2026-02-07 20:40:02,761 - 1261426 - MainThread - AddShell-Prod - INFO - 壳代码注入完成: /home/qhq/add_shell/hello_addshell
+2026-02-07 20:40:02,761 - 1261426 - MainThread - AddShell-Prod - INFO - 文件保存完成: /home/qhq/add_shell/hello_addshell, SHA256=b484e97294c1beb8...
+2026-02-07 20:50:33,973 - 1266994 - MainThread - AddShell-Prod - INFO - 前置检查通过: /home/qhq/add_shell/hello
+2026-02-07 20:50:33,983 - 1266994 - MainThread - AddShell-Prod - INFO - 文件解析完成: ELF, 入口点=0x1050, 代码段=0x1050 (0x259字节)
+2026-02-07 20:50:34,343 - 1266994 - MainThread - AddShell-Prod - INFO - 密钥生成完成: AES-256位, RSA=2048位
+2026-02-07 20:50:34,349 - 1266994 - MainThread - AddShell-Prod - INFO - 代码段加密完成: 原始大小=259字节, 加密后大小=272字节
+2026-02-07 20:50:34,350 - 1266994 - MainThread - AddShell-Prod - ERROR - 反调试代码生成失败: Invalid operand (KS_ERR_ASM_INVALIDOPERAND)
+2026-02-07 20:50:34,350 - 1266994 - MainThread - AddShell-Prod - ERROR - 解密代码生成失败: Invalid operand (KS_ERR_ASM_INVALIDOPERAND)
+2026-02-07 20:50:34,353 - 1266994 - MainThread - AddShell-Prod - INFO - 壳代码生成完成: 总长度=37字节, 反调试=16字节, 解密=16字节
+2026-02-07 20:50:34,353 - 1266994 - MainThread - AddShell-Prod - INFO - 开始加壳: /home/qhq/add_shell/hello
+2026-02-07 20:50:34,353 - 1266994 - MainThread - AddShell-Prod - INFO - ✅ 反调试功能已启用
+2026-02-07 20:50:34,353 - 1266994 - MainThread - AddShell-Prod - INFO - ✅ 代码段加密功能已启用 (AES-256位)
+2026-02-07 20:50:34,354 - 1266994 - MainThread - AddShell-Prod - ERROR - 加壳失败: 文件已存在且禁止覆盖: /home/qhq/add_shell/hello_addshell
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 804, in main
+    shell.save(output_file)
+    ~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/qhq/add_shell/addshell.py", line 744, in save
+    raise FileExistsError(f"文件已存在且禁止覆盖: {output_path}")
+FileExistsError: 文件已存在且禁止覆盖: /home/qhq/add_shell/hello_addshell
+
+2026-02-07 20:51:05,034 - 1267355 - MainThread - AddShell-Prod - INFO - 前置检查通过: /home/qhq/add_shell/hello
+2026-02-07 20:51:05,044 - 1267355 - MainThread - AddShell-Prod - INFO - 文件解析完成: ELF, 入口点=0x1050, 代码段=0x1050 (0x259字节)
+2026-02-07 20:51:05,679 - 1267355 - MainThread - AddShell-Prod - INFO - 密钥生成完成: AES-256位, RSA=2048位
+2026-02-07 20:51:05,686 - 1267355 - MainThread - AddShell-Prod - INFO - 代码段加密完成: 原始大小=259字节, 加密后大小=272字节
+2026-02-07 20:51:05,687 - 1267355 - MainThread - AddShell-Prod - ERROR - 反调试代码生成失败: Invalid operand (KS_ERR_ASM_INVALIDOPERAND)
+2026-02-07 20:51:05,687 - 1267355 - MainThread - AddShell-Prod - ERROR - 解密代码生成失败: Invalid operand (KS_ERR_ASM_INVALIDOPERAND)
+2026-02-07 20:51:05,687 - 1267355 - MainThread - AddShell-Prod - INFO - 壳代码生成完成: 总长度=37字节, 反调试=16字节, 解密=16字节
+2026-02-07 20:51:05,687 - 1267355 - MainThread - AddShell-Prod - INFO - 开始加壳: /home/qhq/add_shell/hello
+2026-02-07 20:51:05,687 - 1267355 - MainThread - AddShell-Prod - INFO - ✅ 反调试功能已启用
+2026-02-07 20:51:05,687 - 1267355 - MainThread - AddShell-Prod - INFO - ✅ 代码段加密功能已启用 (AES-256位)
+2026-02-07 20:51:05,687 - 1267355 - MainThread - AddShell-Prod - INFO - 注入完成: 壳代码长度=37字节, 输出文件=/home/qhq/add_shell/hello_addshell
+2026-02-07 20:51:05,687 - 1267355 - MainThread - AddShell-Prod - INFO - 文件保存完成: /home/qhq/add_shell/hello_addshell, SHA256=ba461b9c594e059f...
+2026-02-07 20:59:33,494 - 1274988 - MainThread - AddShell-Prod - ERROR - 加壳失败: 文件不存在: /home/qhq/add_shell/hello_addshell
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 828, in main
+    shell = AddShell(target_file, mode)
+  File "/home/qhq/add_shell/addshell.py", line 670, in __init__
+    self._pre_check()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 675, in _pre_check
+    raise FileNotFoundError(f"文件不存在: {self.file_path}")
+FileNotFoundError: 文件不存在: /home/qhq/add_shell/hello_addshell
+
+2026-02-07 21:04:34,793 - 1278322 - MainThread - AddShell-Prod - ERROR - 加壳失败: 解析ELF文件失败: 'str' object has no attribute 'seek'
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 693, in _pre_check
+    self.elf_manipulator = ELFManipulator(self.input_file)
+                           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/qhq/add_shell/addshell.py", line 300, in __init__
+    self._parse_elf()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 307, in _parse_elf
+    self.elf_file = ELFFile(self.file_path)
+                    ~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/qhq/add_shell/.venv/lib/python3.13/site-packages/elftools/elf/elffile.py", line 70, in __init__
+    self.stream.seek(0, io.SEEK_END)
+    ^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'seek'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 861, in main
+    shell = AddShell(input_file, mode)
+  File "/home/qhq/add_shell/addshell.py", line 671, in __init__
+    self._pre_check()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 695, in _pre_check
+    raise ValueError(f"解析ELF文件失败: {e}")
+ValueError: 解析ELF文件失败: 'str' object has no attribute 'seek'
+
+2026-02-07 21:50:51,565 - 1301738 - MainThread - AddShell-Prod - ERROR - 加壳失败: 解析ELF文件失败: expected str, bytes or os.PathLike object, not BufferedReader
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 694, in _pre_check
+    self.elf_manipulator = ELFManipulator(f)
+                           ~~~~~~~~~~~~~~^^^
+  File "/home/qhq/add_shell/addshell.py", line 300, in __init__
+    self._parse_elf()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 304, in _parse_elf
+    with open(self.file_path, 'rb') as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected str, bytes or os.PathLike object, not BufferedReader
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 862, in main
+    shell = AddShell(input_file, mode)
+  File "/home/qhq/add_shell/addshell.py", line 671, in __init__
+    self._pre_check()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 696, in _pre_check
+    raise ValueError(f"解析ELF文件失败: {e}")
+ValueError: 解析ELF文件失败: expected str, bytes or os.PathLike object, not BufferedReader
+
+2026-02-07 21:51:26,249 - 1302137 - MainThread - AddShell-Prod - ERROR - 加壳失败: 解析ELF文件失败: embedded null byte
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 695, in _pre_check
+    self.elf_manipulator = ELFManipulator(file_data)
+                           ~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/qhq/add_shell/addshell.py", line 300, in __init__
+    self._parse_elf()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 304, in _parse_elf
+    with open(self.file_path, 'rb') as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: embedded null byte
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 863, in main
+    shell = AddShell(input_file, mode)
+  File "/home/qhq/add_shell/addshell.py", line 671, in __init__
+    self._pre_check()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 697, in _pre_check
+    raise ValueError(f"解析ELF文件失败: {e}")
+ValueError: 解析ELF文件失败: embedded null byte
+
+2026-02-07 21:51:39,886 - 1302303 - MainThread - AddShell-Prod - ERROR - 加壳失败: 解析ELF文件失败: embedded null byte
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 695, in _pre_check
+    self.elf_manipulator = ELFManipulator(file_data)
+                           ~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/qhq/add_shell/addshell.py", line 300, in __init__
+    self._parse_elf()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 304, in _parse_elf
+    with open(self.file_path, 'rb') as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: embedded null byte
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 863, in main
+    shell = AddShell(input_file, mode)
+  File "/home/qhq/add_shell/addshell.py", line 671, in __init__
+    self._pre_check()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 697, in _pre_check
+    raise ValueError(f"解析ELF文件失败: {e}")
+ValueError: 解析ELF文件失败: embedded null byte
+
+2026-02-07 21:54:49,558 - 1302677 - MainThread - AddShell-Prod - ERROR - 加壳失败: 解析ELF文件失败: [Errno 2] No such file or directory: b''
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 695, in _pre_check
+    self.elf_manipulator = ELFManipulator(file_data)
+                           ~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/qhq/add_shell/addshell.py", line 300, in __init__
+    self._parse_elf()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 304, in _parse_elf
+    with open(self.file_path, 'rb') as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: b''
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 863, in main
+    shell = AddShell(input_file, mode)
+  File "/home/qhq/add_shell/addshell.py", line 671, in __init__
+    self._pre_check()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 697, in _pre_check
+    raise ValueError(f"解析ELF文件失败: {e}")
+ValueError: 解析ELF文件失败: [Errno 2] No such file or directory: b''
+
+2026-02-07 21:55:51,360 - 1304572 - MainThread - AddShell-Prod - ERROR - 加壳失败: 解析ELF文件失败: embedded null byte
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 694, in _pre_check
+    self.elf_manipulator = ELFManipulator(f.read())
+                           ~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/qhq/add_shell/addshell.py", line 300, in __init__
+    self._parse_elf()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 304, in _parse_elf
+    with open(self.file_path, 'rb') as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: embedded null byte
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 862, in main
+    shell = AddShell(input_file, mode)
+  File "/home/qhq/add_shell/addshell.py", line 671, in __init__
+    self._pre_check()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 696, in _pre_check
+    raise ValueError(f"解析ELF文件失败: {e}")
+ValueError: 解析ELF文件失败: embedded null byte
+
+2026-02-07 21:56:01,175 - 1304711 - MainThread - AddShell-Prod - ERROR - 加壳失败: 解析ELF文件失败: embedded null byte
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 694, in _pre_check
+    self.elf_manipulator = ELFManipulator(f.read())
+                           ~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/qhq/add_shell/addshell.py", line 300, in __init__
+    self._parse_elf()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 304, in _parse_elf
+    with open(self.file_path, 'rb') as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: embedded null byte
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 862, in main
+    shell = AddShell(input_file, mode)
+  File "/home/qhq/add_shell/addshell.py", line 671, in __init__
+    self._pre_check()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 696, in _pre_check
+    raise ValueError(f"解析ELF文件失败: {e}")
+ValueError: 解析ELF文件失败: embedded null byte
+
+2026-02-07 21:59:54,943 - 1304823 - MainThread - AddShell-Prod - ERROR - 加壳失败: 解析ELF文件失败: [Errno 2] No such file or directory: b''
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 694, in _pre_check
+    self.elf_manipulator = ELFManipulator(f.read())
+                           ~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/qhq/add_shell/addshell.py", line 300, in __init__
+    self._parse_elf()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 304, in _parse_elf
+    with open(self.file_path, 'rb') as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: b''
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 862, in main
+    shell = AddShell(input_file, mode)
+  File "/home/qhq/add_shell/addshell.py", line 671, in __init__
+    self._pre_check()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 696, in _pre_check
+    raise ValueError(f"解析ELF文件失败: {e}")
+ValueError: 解析ELF文件失败: [Errno 2] No such file or directory: b''
+
+2026-02-07 22:02:06,066 - 1306997 - MainThread - AddShell-Prod - ERROR - 加壳失败: 解析ELF文件失败: embedded null byte
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 694, in _pre_check
+    self.elf_manipulator = ELFManipulator(f.read())
+                           ~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/qhq/add_shell/addshell.py", line 300, in __init__
+    self._parse_elf()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 304, in _parse_elf
+    with open(self.file_path, 'rb') as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: embedded null byte
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 862, in main
+    shell = AddShell(input_file, mode)
+  File "/home/qhq/add_shell/addshell.py", line 671, in __init__
+    self._pre_check()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 696, in _pre_check
+    raise ValueError(f"解析ELF文件失败: {e}")
+ValueError: 解析ELF文件失败: embedded null byte
+
+2026-02-07 22:03:23,438 - 1308692 - MainThread - AddShell-Prod - ERROR - 加壳失败: 解析ELF文件失败: 'str' object has no attribute 'seek'
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 693, in _pre_check
+    self.elf_manipulator = ELFManipulator(self.input_file)
+                           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/qhq/add_shell/addshell.py", line 300, in __init__
+    self._parse_elf()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 307, in _parse_elf
+    self.elf_file = ELFFile(self.file_path)
+                    ~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/qhq/add_shell/.venv/lib/python3.13/site-packages/elftools/elf/elffile.py", line 70, in __init__
+    self.stream.seek(0, io.SEEK_END)
+    ^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'seek'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 861, in main
+    shell = AddShell(input_file, mode)
+  File "/home/qhq/add_shell/addshell.py", line 671, in __init__
+    self._pre_check()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 695, in _pre_check
+    raise ValueError(f"解析ELF文件失败: {e}")
+ValueError: 解析ELF文件失败: 'str' object has no attribute 'seek'
+
+2026-02-08 19:04:55,836 - 9209 - MainThread - AddShell-Prod - ERROR - 加壳失败: 解析ELF文件失败: 'str' object has no attribute 'seek'
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 687, in _pre_check
+    self.elf_manipulator = ELFManipulator(self.input_file)
+                           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/qhq/add_shell/addshell.py", line 294, in __init__
+    self._parse_elf()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 301, in _parse_elf
+    self.elf_file = ELFFile(self.file_path)
+                    ~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/qhq/add_shell/.venv/lib/python3.13/site-packages/elftools/elf/elffile.py", line 70, in __init__
+    self.stream.seek(0, io.SEEK_END)
+    ^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'seek'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 855, in main
+    shell = AddShell(input_file, mode)
+  File "/home/qhq/add_shell/addshell.py", line 665, in __init__
+    self._pre_check()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 689, in _pre_check
+    raise ValueError(f"解析ELF文件失败: {e}")
+ValueError: 解析ELF文件失败: 'str' object has no attribute 'seek'
+
+2026-02-08 19:07:17,936 - 11716 - MainThread - AddShell-Prod - ERROR - 加壳失败: 解析ELF文件失败: 'str' object has no attribute 'seek'
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 687, in _pre_check
+    self.elf_manipulator = ELFManipulator(self.input_file)
+                           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/qhq/add_shell/addshell.py", line 294, in __init__
+    self._parse_elf()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 301, in _parse_elf
+    self.elf_file = ELFFile(self.file_path)
+                    ~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/qhq/add_shell/.venv/lib/python3.13/site-packages/elftools/elf/elffile.py", line 70, in __init__
+    self.stream.seek(0, io.SEEK_END)
+    ^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'seek'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 855, in main
+    shell = AddShell(input_file, mode)
+  File "/home/qhq/add_shell/addshell.py", line 665, in __init__
+    self._pre_check()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 689, in _pre_check
+    raise ValueError(f"解析ELF文件失败: {e}")
+ValueError: 解析ELF文件失败: 'str' object has no attribute 'seek'
+
+2026-02-08 19:08:54,064 - 13447 - MainThread - AddShell-Prod - ERROR - 加壳失败: 解析ELF文件失败: seek of closed file
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 688, in _pre_check
+    self.elf_manipulator = ELFManipulator(self.input_file)
+                           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/qhq/add_shell/addshell.py", line 294, in __init__
+    self._parse_elf()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 307, in _parse_elf
+    for section in self.elf_file.iter_sections():
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/.venv/lib/python3.13/site-packages/elftools/elf/elffile.py", line 201, in iter_sections
+    section = self.get_section(i)
+  File "/home/qhq/add_shell/.venv/lib/python3.13/site-packages/elftools/elf/elffile.py", line 138, in get_section
+    section_header = self._get_section_header(n)
+  File "/home/qhq/add_shell/.venv/lib/python3.13/site-packages/elftools/elf/elffile.py", line 686, in _get_section_header
+    return struct_parse(
+        self.structs.Elf_Shdr,
+        self.stream,
+        stream_pos=stream_pos)
+  File "/home/qhq/add_shell/.venv/lib/python3.13/site-packages/elftools/common/utils.py", line 42, in struct_parse
+    stream.seek(stream_pos)
+    ~~~~~~~~~~~^^^^^^^^^^^^
+ValueError: seek of closed file
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 856, in main
+    shell = AddShell(input_file, mode)
+  File "/home/qhq/add_shell/addshell.py", line 666, in __init__
+    self._pre_check()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 690, in _pre_check
+    raise ValueError(f"解析ELF文件失败: {e}")
+ValueError: 解析ELF文件失败: seek of closed file
+
+2026-02-08 19:10:17,770 - 14915 - MainThread - AddShell-Prod - INFO - ELF解析完成: 入口点=0x1050, .text=0x1050 (0x259字节)
+2026-02-08 19:10:17,771 - 14915 - MainThread - AddShell-Prod - INFO - 前置检查通过: 输入文件=/home/qhq/add_shell/hello, 模式=advanced
+2026-02-08 19:10:17,771 - 14915 - MainThread - AddShell-Prod - INFO - 开始加壳: /home/qhq/add_shell/hello -> /home/qhq/add_shell/hello_addshell, 模式=advanced
+2026-02-08 19:10:17,787 - 14915 - MainThread - AddShell-Prod - ERROR - 加壳失败: 'ascii' codec can't encode characters in position 30-34: ordinal not in range(128)
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 714, in run
+    self._advanced_protection()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 756, in _advanced_protection
+    self.shellcode, self.shellcode_addr = shellcode_gen.generate_shellcode()
+                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 577, in generate_shellcode
+    encoding, _ = self.ks.asm(asm)
+                  ~~~~~~~~~~~^^^^^
+  File "/home/qhq/add_shell/.venv/lib/python3.13/site-packages/keystone/keystone.py", line 208, in asm
+    string = string.encode('ascii')
+UnicodeEncodeError: 'ascii' codec can't encode characters in position 30-34: ordinal not in range(128)
+
+2026-02-08 19:10:17,788 - 14915 - MainThread - AddShell-Prod - ERROR - 加壳失败: 'ascii' codec can't encode characters in position 30-34: ordinal not in range(128)
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 857, in main
+    shell.run(output_file)
+    ~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/qhq/add_shell/addshell.py", line 714, in run
+    self._advanced_protection()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 756, in _advanced_protection
+    self.shellcode, self.shellcode_addr = shellcode_gen.generate_shellcode()
+                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 577, in generate_shellcode
+    encoding, _ = self.ks.asm(asm)
+                  ~~~~~~~~~~~^^^^^
+  File "/home/qhq/add_shell/.venv/lib/python3.13/site-packages/keystone/keystone.py", line 208, in asm
+    string = string.encode('ascii')
+UnicodeEncodeError: 'ascii' codec can't encode characters in position 30-34: ordinal not in range(128)
+
+2026-02-08 19:13:56,829 - 17377 - MainThread - AddShell-Prod - INFO - ELF解析完成: 入口点=0x1050, .text=0x1050 (0x259字节)
+2026-02-08 19:13:56,829 - 17377 - MainThread - AddShell-Prod - INFO - 前置检查通过: 输入文件=/home/qhq/add_shell/hello, 模式=advanced
+2026-02-08 19:13:56,829 - 17377 - MainThread - AddShell-Prod - INFO - 开始加壳: /home/qhq/add_shell/hello -> /home/qhq/add_shell/hello_addshell, 模式=advanced
+2026-02-08 19:13:56,841 - 17377 - MainThread - AddShell-Prod - ERROR - 加壳失败: invalid literal for int() with base 10: b'PWH\xc7\xc0F\x00\x00\x00H\xc7\xc7\x00\x00\x00\x00\x0f\x05H\x83\xf8\xff\x0f\x84\x84\x00\x00\x00_XPWVRH\xc7\xc0\n\x00\x00\x00H\xc7\xc7P\x10\x00\x00H\xc7\xc6\x03\x01\x00\x00H\xc7\xc2\x07\x00\x00\x00\x0
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 692, in run
+    self._advanced_protection()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 738, in _advanced_protection
+    injected_elf = self.elf_manipulator.inject_shellcode(encrypted_elf, int(self.shellcode))
+                                                                        ~~~^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: b'PWH\xc7\xc0F\x00\x00\x00H\xc7\xc7\x00\x00\x00\x00\x0f\x05H\x83\xf8\xff\x0f\x84\x84\x00\x00\x00_XPWVRH\xc7\xc0\n\x00\x00\x00H\xc7\xc7P\x10\x00\x00H\xc7\xc6\x03\x01\x00\x00H\xc7\xc2\x07\x00\x00\x00\x0
+
+2026-02-08 19:13:56,841 - 17377 - MainThread - AddShell-Prod - ERROR - 加壳失败: invalid literal for int() with base 10: b'PWH\xc7\xc0F\x00\x00\x00H\xc7\xc7\x00\x00\x00\x00\x0f\x05H\x83\xf8\xff\x0f\x84\x84\x00\x00\x00_XPWVRH\xc7\xc0\n\x00\x00\x00H\xc7\xc7P\x10\x00\x00H\xc7\xc6\x03\x01\x00\x00H\xc7\xc2\x07\x00\x00\x00\x0
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 835, in main
+    shell.run(output_file)
+    ~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/qhq/add_shell/addshell.py", line 692, in run
+    self._advanced_protection()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 738, in _advanced_protection
+    injected_elf = self.elf_manipulator.inject_shellcode(encrypted_elf, int(self.shellcode))
+                                                                        ~~~^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: b'PWH\xc7\xc0F\x00\x00\x00H\xc7\xc7\x00\x00\x00\x00\x0f\x05H\x83\xf8\xff\x0f\x84\x84\x00\x00\x00_XPWVRH\xc7\xc0\n\x00\x00\x00H\xc7\xc7P\x10\x00\x00H\xc7\xc6\x03\x01\x00\x00H\xc7\xc2\x07\x00\x00\x00\x0
+
+2026-02-08 19:14:39,967 - 17777 - MainThread - AddShell-Prod - INFO - ELF解析完成: 入口点=0x1050, .text=0x1050 (0x259字节)
+2026-02-08 19:14:39,967 - 17777 - MainThread - AddShell-Prod - INFO - 前置检查通过: 输入文件=/home/qhq/add_shell/hello, 模式=advanced
+2026-02-08 19:14:39,967 - 17777 - MainThread - AddShell-Prod - INFO - 开始加壳: /home/qhq/add_shell/hello -> /home/qhq/add_shell/hello_addshell, 模式=advanced
+2026-02-08 19:14:39,977 - 17777 - MainThread - AddShell-Prod - ERROR - 加壳失败: can't concat int to bytes
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 692, in run
+    self._advanced_protection()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 738, in _advanced_protection
+    injected_elf = self.elf_manipulator.inject_shellcode(encrypted_elf, self.shellcode)
+  File "/home/qhq/add_shell/addshell.py", line 352, in inject_shellcode
+    if inject_offset + len(shellcode) > len(new_elf):
+       ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+TypeError: can't concat int to bytes
+
+2026-02-08 19:14:39,977 - 17777 - MainThread - AddShell-Prod - ERROR - 加壳失败: can't concat int to bytes
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 835, in main
+    shell.run(output_file)
+    ~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/qhq/add_shell/addshell.py", line 692, in run
+    self._advanced_protection()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 738, in _advanced_protection
+    injected_elf = self.elf_manipulator.inject_shellcode(encrypted_elf, self.shellcode)
+  File "/home/qhq/add_shell/addshell.py", line 352, in inject_shellcode
+    if inject_offset + len(shellcode) > len(new_elf):
+       ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+TypeError: can't concat int to bytes
+
+2026-02-08 19:17:27,405 - 19205 - MainThread - AddShell-Prod - INFO - ELF解析完成: 入口点=0x1050, .text=0x1050 (0x259字节)
+2026-02-08 19:17:27,406 - 19205 - MainThread - AddShell-Prod - INFO - 前置检查通过: 输入文件=/home/qhq/add_shell/hello, 模式=advanced
+2026-02-08 19:17:27,406 - 19205 - MainThread - AddShell-Prod - INFO - 开始加壳: /home/qhq/add_shell/hello -> /home/qhq/add_shell/hello_addshell, 模式=advanced
+2026-02-08 19:17:27,414 - 19205 - MainThread - AddShell-Prod - INFO - 全局变量加密完成
+2026-02-08 19:17:27,415 - 19205 - MainThread - AddShell-Prod - INFO - 加壳完成: /home/qhq/add_shell/hello_addshell
+2026-02-08 19:23:58,861 - 25096 - MainThread - AddShell-Prod - INFO - ELF解析完成: 入口点=0x1050, .text=0x1050 (0x259字节), 架构=64位
+2026-02-08 19:23:58,861 - 25096 - MainThread - AddShell-Prod - INFO - 前置检查通过: 输入文件=/home/qhq/add_shell/hello, 模式=advanced
+2026-02-08 19:23:58,861 - 25096 - MainThread - AddShell-Prod - INFO - 开始加壳: /home/qhq/add_shell/hello -> /home/qhq/add_shell/hello_addshell, 模式=advanced
+2026-02-08 19:23:58,861 - 25096 - MainThread - AddShell-Prod - INFO - AES密钥: 1378b4a224fdbe1a63413ea5ac389f7be4e2e1f7e4f6c96151fa6f158a396206, IV: 3a50734403e28bab2dec9e0d220cf820
+2026-02-08 19:23:58,870 - 25096 - MainThread - AddShell-Prod - ERROR - 加壳失败: 'ascii' codec can't encode characters in position 25-29: ordinal not in range(128)
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 681, in run
+    self._advanced_protection()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 717, in _advanced_protection
+    self.shellcode = shellcode_gen.generate_shellcode()
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 582, in generate_shellcode
+    return self._generate_aes_decrypt_shellcode(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.elf_info.text_vaddr,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        self.aes_iv
+        ^^^^^^^^^^^
+    )
+    ^
+  File "/home/qhq/add_shell/addshell.py", line 568, in _generate_aes_decrypt_shellcode
+    encoding, count = self.ks.asm(asm)
+                      ~~~~~~~~~~~^^^^^
+  File "/home/qhq/add_shell/.venv/lib/python3.13/site-packages/keystone/keystone.py", line 208, in asm
+    string = string.encode('ascii')
+UnicodeEncodeError: 'ascii' codec can't encode characters in position 25-29: ordinal not in range(128)
+
+2026-02-08 19:23:58,871 - 25096 - MainThread - AddShell-Prod - ERROR - 加壳失败: 'ascii' codec can't encode characters in position 25-29: ordinal not in range(128)
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 797, in main
+    shell.run(output_file)
+    ~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/qhq/add_shell/addshell.py", line 681, in run
+    self._advanced_protection()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 717, in _advanced_protection
+    self.shellcode = shellcode_gen.generate_shellcode()
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 582, in generate_shellcode
+    return self._generate_aes_decrypt_shellcode(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.elf_info.text_vaddr,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        self.aes_iv
+        ^^^^^^^^^^^
+    )
+    ^
+  File "/home/qhq/add_shell/addshell.py", line 568, in _generate_aes_decrypt_shellcode
+    encoding, count = self.ks.asm(asm)
+                      ~~~~~~~~~~~^^^^^
+  File "/home/qhq/add_shell/.venv/lib/python3.13/site-packages/keystone/keystone.py", line 208, in asm
+    string = string.encode('ascii')
+UnicodeEncodeError: 'ascii' codec can't encode characters in position 25-29: ordinal not in range(128)
+
+2026-02-08 19:25:57,111 - 26224 - MainThread - AddShell-Prod - INFO - ELF解析完成: 入口点=0x1050, .text=0x1050 (0x259字节), 架构=64位
+2026-02-08 19:25:57,111 - 26224 - MainThread - AddShell-Prod - INFO - 前置检查通过: 输入文件=/home/qhq/add_shell/hello, 模式=advanced
+2026-02-08 19:25:57,111 - 26224 - MainThread - AddShell-Prod - INFO - 开始加壳: /home/qhq/add_shell/hello -> /home/qhq/add_shell/hello_addshell, 模式=advanced
+2026-02-08 19:25:57,111 - 26224 - MainThread - AddShell-Prod - INFO - AES密钥: 9e9eabf0f1c80e9e7adff34bab48b828c54bb75152762ce403adfaa399619785, IV: 5860557775201a9c44e8added265fd2e
+2026-02-08 19:25:57,119 - 26224 - MainThread - AddShell-Prod - INFO - 壳代码长度: 126字节
+2026-02-08 19:25:57,119 - 26224 - MainThread - AddShell-Prod - INFO - 壳代码注入位置：文件偏移=0x4000, 虚拟地址=0x5000
+2026-02-08 19:25:57,128 - 26224 - MainThread - AddShell-Prod - INFO - 输出文件格式验证通过
+2026-02-08 19:25:57,128 - 26224 - MainThread - AddShell-Prod - INFO - 加壳完成: /home/qhq/add_shell/hello_addshell
+2026-02-08 19:29:15,606 - 28086 - MainThread - AddShell-Prod - INFO - ELF解析完成: 入口点=0x401040, .text=0x1040 (0x251字节), 架构=64位
+2026-02-08 19:29:15,606 - 28086 - MainThread - AddShell-Prod - INFO - 前置检查通过: 输入文件=/home/qhq/add_shell/hello, 模式=advanced
+2026-02-08 19:29:15,606 - 28086 - MainThread - AddShell-Prod - INFO - 开始加壳: /home/qhq/add_shell/hello -> /home/qhq/add_shell/hello_addshell, 模式=advanced
+2026-02-08 19:29:15,606 - 28086 - MainThread - AddShell-Prod - INFO - AES密钥: 90f914a02bd134b45938ed69b175b623cd4cfc5aa20a36b0c06a913190327d98, IV: 4e25cbf065b2edc99a719146f13afa6c
+2026-02-08 19:29:15,614 - 28086 - MainThread - AddShell-Prod - INFO - 壳代码长度: 126字节
+2026-02-08 19:29:15,614 - 28086 - MainThread - AddShell-Prod - INFO - 壳代码注入位置：文件偏移=0x4000, 虚拟地址=0x405000
+2026-02-08 19:29:15,616 - 28086 - MainThread - AddShell-Prod - INFO - 输出文件格式验证通过
+2026-02-08 19:29:15,617 - 28086 - MainThread - AddShell-Prod - INFO - 加壳完成: /home/qhq/add_shell/hello_addshell
+2026-02-08 19:58:37,294 - 57876 - MainThread - AddShell-Prod - INFO - ELF解析完成: 入口点=0x401040, .text=0x401040 (对齐后=0x401000), 大小=0x251字节, PIE=False
+2026-02-08 19:58:37,294 - 57876 - MainThread - AddShell-Prod - INFO - 前置检查通过: 输入文件=/home/qhq/add_shell/hello, 模式=basic
+2026-02-08 19:58:37,294 - 57876 - MainThread - AddShell-Prod - INFO - 开始加壳: /home/qhq/add_shell/hello -> /home/qhq/add_shell/hello_addshell, 模式=basic
+2026-02-08 19:58:37,300 - 57876 - MainThread - AddShell-Prod - INFO - 基础模式：符号剥离完成
+2026-02-08 19:58:37,300 - 57876 - MainThread - AddShell-Prod - INFO - 加壳完成: /home/qhq/add_shell/hello_addshell
+2026-02-09 21:12:49,727 - 147587 - MainThread - AddShell-Prod - INFO - ELF解析完成: 入口点=0x401040, .text=0x401040 (对齐后=0x401000), 大小=0x251字节, PIE=False
+2026-02-09 21:12:49,728 - 147587 - MainThread - AddShell-Prod - INFO - 前置检查通过: 输入文件=/home/qhq/add_shell/hello, 模式=advanced
+2026-02-09 21:12:49,728 - 147587 - MainThread - AddShell-Prod - INFO - 开始加壳: /home/qhq/add_shell/hello -> /home/qhq/add_shell/hello_addshell, 模式=advanced
+2026-02-09 21:12:49,731 - 147587 - MainThread - AddShell-Prod - ERROR - 加壳失败: 'ascii' codec can't encode characters in position 25-29: ordinal not in range(128)
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 468, in run
+    self._advanced_protection()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 495, in _advanced_protection
+    shellcode = shellcode_gen.generate_shellcode()
+  File "/home/qhq/add_shell/addshell.py", line 413, in generate_shellcode
+    encoding, count = self.ks.asm(asm_template)
+                      ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/qhq/add_shell/.venv/lib/python3.13/site-packages/keystone/keystone.py", line 208, in asm
+    string = string.encode('ascii')
+UnicodeEncodeError: 'ascii' codec can't encode characters in position 25-29: ordinal not in range(128)
+
+2026-02-09 21:12:49,731 - 147587 - MainThread - AddShell-Prod - ERROR - 加壳失败: 'ascii' codec can't encode characters in position 25-29: ordinal not in range(128)
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 565, in main
+    shell.run(output_file)
+    ~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/qhq/add_shell/addshell.py", line 468, in run
+    self._advanced_protection()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 495, in _advanced_protection
+    shellcode = shellcode_gen.generate_shellcode()
+  File "/home/qhq/add_shell/addshell.py", line 413, in generate_shellcode
+    encoding, count = self.ks.asm(asm_template)
+                      ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/qhq/add_shell/.venv/lib/python3.13/site-packages/keystone/keystone.py", line 208, in asm
+    string = string.encode('ascii')
+UnicodeEncodeError: 'ascii' codec can't encode characters in position 25-29: ordinal not in range(128)
+
+2026-02-09 21:16:23,830 - 149502 - MainThread - AddShell-Prod - INFO - ELF解析完成: 入口点=0x401040, .text=0x401040 (对齐后=0x401000), 大小=0x251字节, PIE=False
+2026-02-09 21:16:23,830 - 149502 - MainThread - AddShell-Prod - INFO - 前置检查通过: 输入文件=/home/qhq/add_shell/hello, 模式=advanced
+2026-02-09 21:16:23,830 - 149502 - MainThread - AddShell-Prod - INFO - 开始加壳: /home/qhq/add_shell/hello -> /home/qhq/add_shell/hello_addshell, 模式=advanced
+2026-02-09 21:16:23,834 - 149502 - MainThread - AddShell-Prod - ERROR - 加壳失败: Invalid operand (KS_ERR_ASM_INVALIDOPERAND)
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 456, in run
+    self._advanced_protection()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 483, in _advanced_protection
+    shellcode = shellcode_gen.generate_shellcode()
+  File "/home/qhq/add_shell/addshell.py", line 401, in generate_shellcode
+    encoding, count = self.ks.asm(asm_template)
+                      ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/qhq/add_shell/.venv/lib/python3.13/site-packages/keystone/keystone.py", line 213, in asm
+    raise KsError(errno, stat_count.value)
+keystone.keystone.KsError: Invalid operand (KS_ERR_ASM_INVALIDOPERAND)
+
+2026-02-09 21:16:23,834 - 149502 - MainThread - AddShell-Prod - ERROR - 加壳失败: Invalid operand (KS_ERR_ASM_INVALIDOPERAND)
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 553, in main
+    shell.run(output_file)
+    ~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/qhq/add_shell/addshell.py", line 456, in run
+    self._advanced_protection()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 483, in _advanced_protection
+    shellcode = shellcode_gen.generate_shellcode()
+  File "/home/qhq/add_shell/addshell.py", line 401, in generate_shellcode
+    encoding, count = self.ks.asm(asm_template)
+                      ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/qhq/add_shell/.venv/lib/python3.13/site-packages/keystone/keystone.py", line 213, in asm
+    raise KsError(errno, stat_count.value)
+keystone.keystone.KsError: Invalid operand (KS_ERR_ASM_INVALIDOPERAND)
+
+2026-02-09 21:21:47,150 - 152579 - MainThread - AddShell-Prod - INFO - ELF解析完成: 入口点=0x401040, .text=0x401040 (对齐后=0x401000), 大小=0x251字节, PIE=False
+2026-02-09 21:21:47,150 - 152579 - MainThread - AddShell-Prod - INFO - 前置检查通过: 输入文件=/home/qhq/add_shell/hello, 模式=advanced
+2026-02-09 21:21:47,151 - 152579 - MainThread - AddShell-Prod - INFO - 开始加壳: /home/qhq/add_shell/hello -> /home/qhq/add_shell/hello_addshell, 模式=advanced
+2026-02-09 21:21:47,151 - 152579 - MainThread - AddShell-Prod - ERROR - 汇编失败：Invalid operand (KS_ERR_ASM_INVALIDOPERAND)，错误码=512
+2026-02-09 21:21:47,151 - 152579 - MainThread - AddShell-Prod - ERROR - 汇编模板：
+push rax
+push rdi
+mov rax, 101
+mov rdi, 0
+syscall
+
+cmp rax, 0xffffffffffffffff
+je debug_detected
+pop rdi
+pop rax
+
+push rax
+push rdi
+push rsi
+push rdx
+mov rax, 10
+mov rdi, 0x401000
+mov rsi, 0x1000
+mov rdx, 7
+syscall
+pop rdx
+pop rsi
+pop rdi
+pop rax
+
+push rbx
+push rcx
+push rdi
+mov rdi, 0x401140
+mov rcx, 0x-5
+xor rbx, rbx
+
+decrypt_loop:
+cmp rbx, rcx
+jge decrypt_end
+mov al, byte [rdi + rbx]
+xor al, 153
+mov byte [rdi + rbx], al
+inc rbx
+jmp decrypt_loop
+
+decrypt_end:
+pop rdi
+pop rcx
+pop rbx
+
+push rax
+push rdi
+push rsi
+push rdx
+mov rax, 10
+mov rdi, 0x401000
+mov rsi, 0x1000
+mov rdx, 5
+syscall
+pop rdx
+pop rsi
+pop rdi
+pop rax
+
+jmp 0x401140
+
+debug_detected:
+mov rax, 60
+mov rdi, 1
+syscall
+2026-02-09 21:21:47,152 - 152579 - MainThread - AddShell-Prod - ERROR - 加壳失败: Invalid operand (KS_ERR_ASM_INVALIDOPERAND)
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 446, in run
+    self._advanced_protection()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 473, in _advanced_protection
+    shellcode = shellcode_gen.generate_shellcode()
+  File "/home/qhq/add_shell/addshell.py", line 388, in generate_shellcode
+    encoding, count = self.ks.asm(asm_template)
+                      ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/qhq/add_shell/.venv/lib/python3.13/site-packages/keystone/keystone.py", line 213, in asm
+    raise KsError(errno, stat_count.value)
+keystone.keystone.KsError: Invalid operand (KS_ERR_ASM_INVALIDOPERAND)
+
+2026-02-09 21:21:47,152 - 152579 - MainThread - AddShell-Prod - ERROR - 加壳失败: Invalid operand (KS_ERR_ASM_INVALIDOPERAND)
+Traceback (most recent call last):
+  File "/home/qhq/add_shell/addshell.py", line 543, in main
+    shell.run(output_file)
+    ~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/qhq/add_shell/addshell.py", line 446, in run
+    self._advanced_protection()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/qhq/add_shell/addshell.py", line 473, in _advanced_protection
+    shellcode = shellcode_gen.generate_shellcode()
+  File "/home/qhq/add_shell/addshell.py", line 388, in generate_shellcode
+    encoding, count = self.ks.asm(asm_template)
+                      ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/qhq/add_shell/.venv/lib/python3.13/site-packages/keystone/keystone.py", line 213, in asm
+    raise KsError(errno, stat_count.value)
+keystone.keystone.KsError: Invalid operand (KS_ERR_ASM_INVALIDOPERAND)
+
